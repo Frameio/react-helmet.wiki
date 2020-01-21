@@ -1,1 +1,1 @@
-Welcome to the react-helmet wiki! __BY: MOHAMMED ISRAIL__
+Welcome to the react-helmet wiki!
